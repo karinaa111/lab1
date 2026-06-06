@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+<h1>Distance & Similarity</h1>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <p>Left numbers:</p>
+    <input type="text" name="left">
+
+    <p>Right numbers:</p>
+    <input type="text" name="right">
+
+    <br><br>
+
+    <button type="submit">Calculate</button>
+</form>
+
+{% if distance_total %}
+    <h2>Distance: {{ distance_total }}</h2>
+{% endif %}
+
+{% if similarity_total %}
+    <h2>Similarity: {{ similarity_total }}</h2>
+{% endif %}
+
+</body>
+</html>
